@@ -1,5 +1,9 @@
 # ChatTable 聊天桌
 
+## Live Demo
+
+https://chattable-flax.vercel.app
+
 > **把 GPT、DeepSeek、Claude 拉上同一张桌子，开完会出结果。**
 
 ChatTable 是一个开源的多 AI 群聊工具：你和多个 AI 坐在同一张桌子上聊天，它们会互相接话、会辩论、会投票，会后自动出一份结论。
